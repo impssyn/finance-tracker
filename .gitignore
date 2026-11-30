@@ -1,0 +1,7 @@
+target/
+out/
+.idea/
+*.iml
+.DS_Store
+# данные приложения
+data/
